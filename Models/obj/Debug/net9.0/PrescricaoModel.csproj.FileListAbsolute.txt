@@ -1,0 +1,11 @@
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\bin\Debug\net9.0\PrescricaoModel.deps.json
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\bin\Debug\net9.0\PrescricaoModel.dll
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\bin\Debug\net9.0\PrescricaoModel.pdb
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\PrescricaoModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\PrescricaoModel.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\PrescricaoModel.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\PrescricaoModel.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\PrescricaoModel.dll
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\refint\PrescricaoModel.dll
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\PrescricaoModel.pdb
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\obj\Debug\net9.0\ref\PrescricaoModel.dll

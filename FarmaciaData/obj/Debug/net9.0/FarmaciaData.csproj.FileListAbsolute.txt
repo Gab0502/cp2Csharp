@@ -1,0 +1,5 @@
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\FarmaciaData\obj\Debug\net9.0\FarmaciaData.csproj.AssemblyReference.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\FarmaciaData\obj\Debug\net9.0\FarmaciaData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\FarmaciaData\obj\Debug\net9.0\FarmaciaData.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\FarmaciaData\obj\Debug\net9.0\FarmaciaData.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\FarmaciaData\obj\Debug\net9.0\FarmaciaData.csproj.CoreCompileInputs.cache

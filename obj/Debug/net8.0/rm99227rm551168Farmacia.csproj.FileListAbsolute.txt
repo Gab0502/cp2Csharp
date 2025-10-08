@@ -1,0 +1,8 @@
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.csproj.AssemblyReference.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.RazorAssemblyInfo.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\obj\Debug\net8.0\rm99227rm551168Farmacia.RazorAssemblyInfo.cs

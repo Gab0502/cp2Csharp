@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "rm99227rm551168-farmacia/1.0.0": {
+        "runtime": {
+          "rm99227rm551168-farmacia.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "rm99227rm551168-farmacia/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

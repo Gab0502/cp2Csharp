@@ -1,0 +1,11 @@
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\bin\Debug\net9.0\RemediosModel.deps.json
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\bin\Debug\net9.0\RemediosModel.dll
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\bin\Debug\net9.0\RemediosModel.pdb
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\RemediosModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\RemediosModel.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\RemediosModel.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\RemediosModel.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\RemediosModel.dll
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\refint\RemediosModel.dll
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\RemediosModel.pdb
+C:\Users\labsfiap\source\repos\WebApplication1\WebApplication1\Models\Remedio\obj\Debug\net9.0\ref\RemediosModel.dll
